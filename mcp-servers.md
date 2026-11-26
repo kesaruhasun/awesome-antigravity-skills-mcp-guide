@@ -22,7 +22,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) provides an
 
 ## Optional local MCP server: Agent Payment Node
 
-[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) provides a local CLI and stdio MCP payment runtime for AI agents on macOS Apple Silicon with Node 24. Signing requires foreground owner approval; MCP never approves payments. Software is MIT licensed; network and third-party fees may apply.
+[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) provides a local CLI and stdio MCP payment runtime for AI agents on macOS Apple Silicon with Node 24. x402 purchases run only within an owner-set x402 policy; direct transfers need owner approval in the terminal, and MCP never approves them. Software is MIT licensed; network and third-party fees may apply.
 
 Install with `brew install nuanu-ai/tap/apn`, then launch with `apn mcp serve`. This is an optional directory entry, separate from the stack's preconfigured inventory.
 
