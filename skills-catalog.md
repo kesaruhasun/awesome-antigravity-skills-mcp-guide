@@ -174,6 +174,7 @@ Production-grade engineering, performance, architecture, and reliability skills 
 - **Conversion & Copywriting:** `cro` (Conversion Rate Optimization), `copywriting`, `copy-editing`, `pricing`, `onboarding`, `paywalls`, `popups`.
 - **Analytics & Experimentation:** `ab-testing`, `analytics`, `attribution`, `churn-prevention`, `customer-research`, `revops`.
 - **Growth & Acquisition:** `cold-email`, `lead-magnets`, `directory-submissions`, `launch`, `product-marketing`, `referrals`, `social`.
+- **Email data quality:** [`email-verification`](https://github.com/moonlitnayeem/fairvalid-ai/tree/main/skills/email-verification) — Official FairValid skill. Trigger when the user asks to verify supplied email addresses or CSV lists, inspect verification-job results, or check credits. Requires the proprietary hosted FairValid service and an account; monthly free-credit limits and paid usage apply.
 
 ---
 
