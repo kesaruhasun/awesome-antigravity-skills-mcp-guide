@@ -131,6 +131,26 @@ Place this configuration in `~/.gemini/config/mcp_config.json` (or your agent's 
 
 ---
 
+## Optional remote MCP server for marketing and sales
+
+[Lead Scorer MCP](https://lead-scorer.com/docs/mcp) is a hosted Streamable HTTP server for B2B teams. It provides tools to monitor posts and comments, schedule approved LinkedIn content, qualify leads, and track opportunities in a shared CRM. It uses a Lead Scorer account and OAuth. The basic CRM and MCP access are free, and some enrichment tools use credits.
+
+Add this entry to the `mcpServers` object in `mcp_config.json`. Antigravity discovers the OAuth settings from the server and prompts you to connect your account.
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "serverUrl": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+See the [Google Antigravity MCP configuration guide](https://antigravity.google/docs/ide/mcp) for remote connections and the [Lead Scorer Outreach plugin](https://github.com/nymphar-ai/lead-scorer-plugin) for the separate Claude Code package.
+
+---
+
 ## 🔒 Security & Best Practices
 
 1. **Authentication:** Remote Google Cloud MCP servers authenticate automatically using Google Application Default Credentials (`gcloud auth application-default login`).
