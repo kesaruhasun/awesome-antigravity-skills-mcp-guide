@@ -131,6 +131,24 @@ Place this configuration in `~/.gemini/config/mcp_config.json` (or your agent's 
 
 ---
 
+## Optional startup research server
+
+For public investor and startup credit research, [Creditable Discovery](https://creditable.vc/agents#discovery) uses Streamable HTTP over HTTPS. To opt in, merge the `creditable-discovery` entry into the `mcpServers` object in `mcp_config.json`. Keep your other entries intact.
+
+```json
+{
+  "mcpServers": {
+    "creditable-discovery": {
+      "serverUrl": "https://creditable.vc/mcp/discovery"
+    }
+  }
+}
+```
+
+Try asking “What pitch instructions does Seedcamp publish? Include the original source.” Use `search_investor_routes` for investor questions, `find_builder_resources` for programs and `read_program` for the terms of Creditable’s own application. This endpoint is read-only. Keep prompts public and leave out decks, emails and private company data. [Connection and privacy details](https://creditable.vc/agents#discovery-privacy).
+
+---
+
 ## 🔒 Security & Best Practices
 
 1. **Authentication:** Remote Google Cloud MCP servers authenticate automatically using Google Application Default Credentials (`gcloud auth application-default login`).

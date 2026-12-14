@@ -275,6 +275,8 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 👉 **See detailed server configs and usage in [`mcp-servers.md`](mcp-servers.md)**.
 
+[Optional startup research server](mcp-servers.md#optional-startup-research-server) for checking pitch routes and credit programs with public queries.
+
 ### Ready-to-Use `mcp_config.json` Template
 
 ```json
