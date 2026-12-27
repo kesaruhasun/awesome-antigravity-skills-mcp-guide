@@ -43,6 +43,11 @@ curl -fsSL https://raw.githubusercontent.com/kesaruhasun/awesome-antigravity-ski
   - [7. Mobile & Cross-Platform (Flutter & Android)](#7-mobile--cross-platform-flutter--android)
   - [8. Fullstack Firebase Suite](#8-fullstack-firebase-suite)
   - [9. Gemini Multimodal & Antigravity SDK](#9-gemini-multimodal--antigravity-sdk)
+  - [10. Web Animation, Motion Craft & Anti-Slop UI](#10-web-animation-motion-craft--anti-slop-ui)
+  - [11. Cloudflare Workers & Edge Platform](#11-cloudflare-workers--edge-platform)
+  - [12. Programmatic Video & Motion Production](#12-programmatic-video--motion-production)
+  - [13. Multi-Agent Workflows, Debugging & Architecture (Superpowers)](#13-multi-agent-workflows-debugging--architecture-superpowers)
+  - [14. SEO, GEO & Editorial Writing](#14-seo-geo--editorial-writing)
 - [🔌 Model Context Protocol (MCP) Servers Directory](#-model-context-protocol-mcp-servers-directory)
   - [Installed & Configured MCP Servers](#installed--configured-mcp-servers)
   - [Ready-to-Use `mcp_config.json` Template](#ready-to-use-mcp_configjson-template)
@@ -229,6 +234,56 @@ Agent skills follow the open [Agent Skills Specification](https://agentskills.io
 * **`gemini-live-api-dev`:** Bidirectional audio/video streaming via WebSocket protocols.
 * **`gemini-omni-flash-api`:** Video synthesis, scene transitions, and image-to-video editing.
 * **`google_maps_platform`:** Maps JavaScript, Places API, Directions, Photorealistic 3D Maps, and Geocoding SDKs.
+
+---
+
+### 10. Web Animation, Motion Craft & Anti-Slop UI
+*High-craft interaction engineering, GPU-composited motion, optical polish, and cross-browser accessibility.*
+
+| Skill Name | Focus | Highlights |
+| :--- | :--- | :--- |
+| [`charles-ux-animation`](skills-catalog.md#web-animation-motion--ui-craft) | Motion Engineering | Frequency triage, custom easing curves, springs, `clip-path` reveals, interruptibility |
+| [`emil-design-eng`](skills-catalog.md#web-animation-motion--ui-craft) | Design Engineering | animations.dev craft, Framer Motion GPU caveats, `@starting-style`, blur state swaps |
+| [`charles-polish`](skills-catalog.md#web-animation-motion--ui-craft) | Micro-Details | Optical alignment, nested radius math, tracking by size, frame-by-frame QA |
+| [`charles-unslop`](skills-catalog.md#web-animation-motion--ui-craft) | Anti-Slop Audit | Eliminates blanket scroll-fades, pulsing dots, generic glows, and hover card scaling |
+| [`impeccable`](skills-catalog.md#web-animation-motion--ui-craft) | Refinement Framework | Preserves incumbent palettes/typography while upgrading rhythm, type & browser surfaces |
+| [`taste-skill`](skills-catalog.md#web-animation-motion--ui-craft) | Portfolio & Landing UI | RSC `'use client'` leaf isolation, `100dvh` stability, Redesign-Preserve protocol |
+| [`apple-design`](skills-catalog.md#web-animation-motion--ui-craft) | Fluid Physics | WWDC critically damped springs, velocity handoff, 3-signal a11y triad |
+| [`gsap-core` / `gsap-scrolltrigger`](skills-catalog.md#web-animation-motion--ui-craft) | Timeline & Scroll | Scrubbed pins, `ScrollTrigger.batch()`, `gsap.matchMedia()` cleanup |
+| [`web-motion-design`](skills-catalog.md#web-animation-motion--ui-craft) | Disney Principles | Classic 12 animation principles mapped to CSS & JS UI states |
+| [`accessible-motion`](skills-catalog.md#web-animation-motion--ui-craft) | Vestibular Safety | WCAG 2.1 (2.3.3, 2.2.2, 2.3.1) `prefers-reduced-motion` fallback matrix |
+| [`micro-interactions` / `page-transitions`](skills-catalog.md#web-animation-motion--ui-craft) | UI Feedback & Routing | Button press states, toggles, View Transitions API snippets |
+| [`web-perf` / `web-design-guidelines`](skills-catalog.md#web-animation-motion--ui-craft) | CWV & Compliance | LCP/INP/CLS profiling and Web Interface Guidelines auditing |
+| [`frontend-ui-engineering` / `web-design-engineer`](skills-catalog.md#web-animation-motion--ui-craft) | Production UI | Breakpoints, WCAG AA semantics, editorial style recipes |
+
+---
+
+### 11. Cloudflare Workers & Edge Platform
+*Full-stack edge engineering, stateful coordination, AI agents, and bot protection.*
+
+- **Included Skills:** `cloudflare`, `workers-best-practices`, `durable-objects`, `agents-sdk`, `wrangler`, `turnstile-spin`, `cloudflare-email-service`, `sandbox-stable`, `basin`, `k2`, `flagship`.
+
+---
+
+### 12. Programmatic Video & Motion Production
+*Code-driven video rendering, explainers, and automated audio/video pipelines.*
+
+- **Included Skills:** `hyperframes` (HTML-to-MP4), `remotion-best-practices` (React video), `anidoodle`, `explainroo`, `manim-composer`, `ffmpeg-skill`, `brag` (automated launch videos).
+
+---
+
+### 13. Multi-Agent Workflows, Debugging & Architecture (Superpowers)
+*Disciplined planning, test-driven execution, parallel agents, and evaluation.*
+
+- **Superpowers Suite:** `brainstorming`, `writing-plans`, `executing-plans`, `systematic-debugging`, `test-driven-development`, `verification-before-completion`, `using-git-worktrees`, `dispatching-parallel-agents`.
+- **Architecture & Evaluation:** `smart-explore` (tree-sitter AST search), `codebase-design`, `domain-modeling`, `tool-design`, `evaluation`, `harness-engineering`.
+
+---
+
+### 14. SEO, GEO & Editorial Writing
+*Search visibility, structured data, AI answer-engine citations, and sharp human prose.*
+
+- **Included Skills:** `seo-fundamentals`, `schema` (JSON-LD & Google feature eligibility), `geo-fundamentals` (ChatGPT/Perplexity/Claude citations), `site-architecture`, `copywriting`, `content-creation`, `no-ai-slop`.
 
 ---
 

@@ -16,6 +16,11 @@ This catalog documents the entire inventory of agent skills, their specific trig
 - [8. Android Platform CLI](#android-platform)
 - [9. Firebase Suite](#firebase-suite)
 - [10. Gemini API & Antigravity SDK](#gemini--antigravity)
+- [11. Web Animation, Motion & UI Craft](#web-animation-motion--ui-craft)
+- [12. Cloudflare Workers & Edge Platform](#cloudflare-workers--edge-platform)
+- [13. Programmatic Video & Motion Production](#programmatic-video--motion-production)
+- [14. Multi-Agent Workflows, Debugging & Evaluation](#multi-agent-workflows-debugging--evaluation)
+- [15. SEO, GEO & Editorial Writing](#seo-geo--editorial-writing)
 
 ---
 
@@ -204,3 +209,53 @@ Full lifecycle tooling for Flutter and Dart application engineering.
 - **`gemini-live-api-dev`:** WebSocket bidirectional voice/video streaming.
 - **`gemini-omni-flash-api`:** Video synthesis and transitions.
 - **`google_maps_platform`:** Maps JS, Places, Routes, 3D photorealistic tiles.
+
+---
+
+## Web Animation, Motion & UI Craft
+
+Curated skills for high-craft, GPU-composited web interfaces, theme-preserving refinement, and accessibility.
+
+| Skill | Primary Strength |
+| :--- | :--- |
+| **`charles-ux-animation`** | Motion triage, easing curves, springs, `clip-path`/mask reveals, interruptibility |
+| **`emil-design-eng`** | animations.dev rules, Framer Motion GPU caveats, `@starting-style`, blur bridges |
+| **`charles-polish`** | Optical alignment, nested radius math, typographic tracking, slow-mo QA |
+| **`charles-unslop`** | Audits and removes generic AI motion clichés and decorative bloat |
+| **`impeccable`** | Holistic refinement preserving existing palette/voice (`animate`, `polish`, `typeset`) |
+| **`taste-skill`** | Next.js RSC leaf isolation, `100dvh` mobile stability, Redesign-Preserve protocol |
+| **`apple-design`** | WWDC fluid physics, critically damped springs, 3-signal accessibility triad |
+| **`gsap-core` / `gsap-scrolltrigger`** | Pinned/scrubbed scroll timelines, `ScrollTrigger.batch()`, `gsap.matchMedia()` |
+| **`web-motion-design`** | Disney's 12 principles applied to CSS/JS UI transitions |
+| **`accessible-motion`** | WCAG 2.1 vestibular-safe `prefers-reduced-motion` patterns |
+| **`micro-interactions`** | Responsive press feedback, toggles, form states, animated checkboxes |
+| **`page-transitions`** | Route transitions and View Transitions API patterns |
+| **`web-perf`** | Core Web Vitals tracing (LCP < 2.5s, INP < 200ms, CLS < 0.1) |
+| **`web-design-guidelines`** | Live Web Interface Guidelines audit with `file:line` findings |
+| **`frontend-ui-engineering`** | Accessible semantics, focus traps, responsive breakpoints |
+| **`web-design-engineer`** | Editorial style recipes and protected-contracts redesign protocol |
+
+---
+
+## Cloudflare Workers & Edge Platform
+
+- **`cloudflare`**, **`workers-best-practices`**, **`durable-objects`**, **`agents-sdk`**, **`wrangler`**, **`turnstile-spin`**, **`cloudflare-email-service`**, **`sandbox-stable`**, **`basin`**, **`k2`**, **`flagship`**.
+
+---
+
+## Programmatic Video & Motion Production
+
+- **`hyperframes`**, **`remotion-best-practices`**, **`anidoodle`**, **`explainroo`**, **`manim-composer`**, **`ffmpeg-skill`**, **`brag`**.
+
+---
+
+## Multi-Agent Workflows, Debugging & Evaluation
+
+- **Superpowers:** **`brainstorming`**, **`writing-plans`**, **`executing-plans`**, **`systematic-debugging`**, **`test-driven-development`**, **`verification-before-completion`**, **`using-git-worktrees`**, **`dispatching-parallel-agents`**.
+- **Architecture & Eval:** **`smart-explore`**, **`codebase-design`**, **`domain-modeling`**, **`tool-design`**, **`evaluation`**, **`harness-engineering`**.
+
+---
+
+## SEO, GEO & Editorial Writing
+
+- **`seo-fundamentals`**, **`schema`**, **`geo-fundamentals`**, **`site-architecture`**, **`copywriting`**, **`content-creation`**, **`no-ai-slop`**.
