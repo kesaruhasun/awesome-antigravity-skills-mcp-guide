@@ -496,5 +496,5 @@ This compilation is licensed under the [MIT License](LICENSE). Individual skills
 ---
 
 <div align="center">
-  <sub>Maintained with ❤️ by <a href="https://github.com/kesaruhasun">Kesaru Hasun</a>. Star ⭐ this repository if you find it helpful!</sub>
+  <sub>Maintained with ❤️ by <a href="https://www.kesaru.me">Kesaru Hasun</a> (<a href="https://github.com/kesaruhasun">@kesaruhasun</a>). Star ⭐ this repository if you find it helpful!</sub>
 </div>
