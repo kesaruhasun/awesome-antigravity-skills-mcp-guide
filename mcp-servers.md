@@ -17,6 +17,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) provides an
 | **`mobile-mcp`** | Local (NPX / Stdio) | Real device & emulator UI automation & crash logs | `@mobilenext/mobile-mcp` |
 | **`remote-composio`** | Remote (HTTPS/SSE) | 100+ SaaS connectors (Canva, GitHub, Slack, Gmail) | `https://connect.composio.dev/mcp` |
 | **`whatsapp`** | Local Bridge (Python / UV) | Real-time WhatsApp messaging, media, and chat ops | Local Python Server + WhatsApp Bridge |
+| **`altworthy`** | Remote (Streamable HTTP) | Compare alternatives to Big Tech services and check who owns them | `https://altworthy.com/mcp` |
 
 ---
 
@@ -55,6 +56,13 @@ Connects coding agents to over 100 enterprise and consumer SaaS tools.
 ### 5. `whatsapp` (WhatsApp Automation MCP)
 Enables secure, agentic messaging and notifications via a localized WhatsApp bridge.
 * **Capabilities:** Sending chat messages, sending media attachments (images, PDFs), monitoring incoming chats, adding reactions, downloading received media.
+
+### 6. `altworthy` (Software Alternatives)
+Use [Altworthy](https://altworthy.com/agents) to check who owns a service before planning a migration. The ten lookup tools require no account or API key.
+* **Key Tools:**
+  - `find_alternatives`: Find replacements for a service such as Gmail.
+  - `compare_products`: Compare up to four services on pricing, ownership and licensing.
+  - `get_owner`: Look up the company behind a product and the available sources.
 
 ---
 
@@ -109,6 +117,9 @@ Place this configuration in `~/.gemini/config/mcp_config.json` (or your agent's 
       "headers": {
         "x-consumer-api-key": "YOUR_COMPOSIO_API_KEY"
       }
+    },
+    "altworthy": {
+      "serverUrl": "https://altworthy.com/mcp"
     },
     "whatsapp": {
       "command": "uv",
